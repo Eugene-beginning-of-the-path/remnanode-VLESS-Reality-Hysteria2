@@ -26,7 +26,7 @@ https://github.com/eGamesAPI/remnawave-reverse-proxy/blob/main/README-RU.md
 # ⚡ Быстрая установка
 
 ```bash
-bash <(curl -sSL https://raw.githubusercontent.com/Rrezzak09VPN/remnanode-VLESS-Reality-Hysteria2/main/setup.sh)
+bash <(curl -sSL https://raw.githubusercontent.com/Eugene-beginning-of-the-path/remnanode-VLESS-Reality-Hysteria2/main/setup.sh)
 ```
 
 ---
